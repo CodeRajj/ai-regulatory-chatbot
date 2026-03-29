@@ -1,0 +1,4 @@
+faiss-cpu==1.7.4
+sentence-transformers==2.2.2
+groq==0.4.2
+numpy==1.25.2
